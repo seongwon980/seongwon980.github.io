@@ -135,3 +135,17 @@ ul, ol {
   margin: 0;
   padding-inline-start: 3em;
 }
+
+p.links {
+  text-align: center;
+}
+
+p.links a {
+  display: inline-block;
+  margin: 0 8px;
+  white-space: nowrap;
+}
+
+p.links i {
+  margin-right: 3px;
+}
